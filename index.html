@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Quality Restaurant | Best Family Restaurant near SRM University</title>
+  <meta name="description" content="Experience delicious dining near SRM University. Quality Restaurant offers a premium family dining experience, flavorful food, takeaway, and delivery in Kattankulathur, Chennai.">
+  <meta name="keywords" content="Best restaurant near SRM University, Family restaurant in Kattankulathur, Restaurants near SRM Chennai, Best food in Kattankulathur, Dine-in restaurants near SRM">
+  
+  <!-- Google Fonts (Playfair Display for elegance, Poppins for clean modern UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- SEO JSON-LD Schema Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Quality Restaurant",
+    "image": "assets/images/hero_food.png",
+    "description": "A modern family restaurant near SRM University offering delicious food and welcoming ambience.",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Pillayar Koil St",
+      "addressLocality": "Kattankulathur, Chennai",
+      "addressRegion": "Tamil Nadu",
+      "postalCode": "603203",
+      "addressCountry": "IN"
+    },
+    "telephone": "+918807886643",
+    "servesCuisine": ["Indian", "Fusion", "Family Specials"],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.8",
+      "reviewCount": "250"
+    },
+    "openingHours": "Mo-Su 11:00-23:00"
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Sticky Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-logo">
+      <h2>Quality.</h2>
+    </div>
+    
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#features">Why Us</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    
+    <div class="nav-actions">
+      <button class="btn btn-primary open-modal-btn">Book Table</button>
+      <div class="mobile-menu-btn" id="mobileMenuBtn">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1 class="hero-headline">Experience Delicious Dining Near SRM University</h1>
+      <p class="hero-subheadline">From flavorful meals to memorable family moments, Quality Restaurant serves taste, comfort, and hospitality all in one place.</p>
+      
+      <div class="hero-ctas">
+        <button class="btn btn-primary open-modal-btn">Reserve a Table</button>
+        <a href="#menu" class="btn btn-outline">Order Now</a>
+      </div>
+      
+      <div class="hero-features">
+        <div class="feature-item"><i class="fa-solid fa-star text-gold"></i> 4.8 Customer Rating</div>
+        <div class="feature-item"><i class="fa-solid fa-users text-gold"></i> Family Friendly</div>
+        <div class="feature-item"><i class="fa-solid fa-motorcycle text-gold"></i> Delivery Available</div>
+        <div class="feature-item"><i class="fa-regular fa-clock text-gold"></i> Open Till 11 PM</div>
+      </div>
+    </div>
+    
+    <a href="#about" class="scroll-indicator">
+      <i class="fa-solid fa-angle-down"></i>
+    </a>
+  </section>
+
+  <!-- About Section -->
+  <section class="about reveal" id="about">
+    <div class="about-content">
+      <h4 class="text-gold" style="font-family: var(--font-body); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px;">Our Story</h4>
+      <h2>Create Memorable Moments Over Delicious Food.</h2>
+      <p>Quality Restaurant is more than just a place to eat; it's a premium dining destination near SRM University where flavors meet comfort. Whether you're a student looking for a satisfying meal, a family seeking a cozy dinner out, or friends gathering to celebrate, we provide the perfect aesthetic and culinary experience.</p>
+      <p>Our chefs use fresh, vibrant ingredients to create dishes that burst with flavor, ensuring every visit is memorable and highly rated by our local food lovers.</p>
+      <button class="btn btn-primary open-modal-btn" style="margin-top: 20px;">Book a Table</button>
+    </div>
+    <div class="about-image">
+      <div class="about-img-wrapper">
+        <img src="assets/images/restaurant_interior.png" alt="Luxurious Restaurant Interior at Quality Restaurant">
+      </div>
+      <div class="experience-badge">
+        <h3>5+</h3>
+        <span>Years of<br>Excellence</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Menu Showcase Section -->
+  <section class="menu reveal" id="menu">
+    <div class="text-center">
+      <h4 class="text-gold" style="font-family: var(--font-body); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px;">Our Menu</h4>
+      <h2 class="section-title">Signature Dishes</h2>
+      <p class="section-subtitle">Discover our highly-rated, mouth-watering specialties carefully crafted for every palate.</p>
+    </div>
+    
+    <div class="menu-filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="starters">Starters</button>
+      <button class="filter-btn" data-filter="mains">Main Course</button>
+      <button class="filter-btn" data-filter="student">Student Favorites</button>
+      <button class="filter-btn" data-filter="desserts">Desserts</button>
+    </div>
+    
+    <div class="menu-grid" id="menuGrid">
+      
+      <!-- Menu Item 1: Tandoori (Starters) -->
+      <div class="menu-item" data-category="starters">
+        <span class="menu-item-badge">Most Loved</span>
+        <img src="assets/images/dish_tandoori.png" alt="Sizzling Hot Tandoori Platter" class="menu-item-img">
+        <div class="menu-item-content">
+          <div class="menu-item-header">
+            <h3 class="menu-item-title">Sizzling Tandoori Platter</h3>
+            <span class="menu-item-price">₹450</span>
+          </div>
+          <p class="menu-item-desc">Premium tandoori chicken and paneer, steaming hot with mint chutney.</p>
+          <button class="menu-item-btn open-modal-btn">Reserve & Order</button>
+        </div>
+      </div>
+      
+      <!-- Menu Item 2: Biryani (Mains) -->
+      <div class="menu-item" data-category="mains">
+        <span class="menu-item-badge">Chef Recommended</span>
+        <img src="assets/images/dish_biryani.png" alt="Authentic Chicken Biryani" class="menu-item-img">
+        <div class="menu-item-content">
+          <div class="menu-item-header">
+            <h3 class="menu-item-title">Authentic Chicken Biryani</h3>
+            <span class="menu-item-price">₹320</span>
+          </div>
+          <p class="menu-item-desc">Aromatic hyderabadi biryani in a traditional clay pot with fresh mint.</p>
+          <button class="menu-item-btn open-modal-btn">Reserve & Order</button>
+        </div>
+      </div>
+      
+      <!-- Menu Item 3: Burger (Student Favorites) -->
+      <div class="menu-item" data-category="student">
+        <span class="menu-item-badge">Customer Favorite</span>
+        <img src="assets/images/dish_burger.png" alt="Gourmet Double Cheese Burger" class="menu-item-img">
+        <div class="menu-item-content">
+          <div class="menu-item-header">
+            <h3 class="menu-item-title">Gourmet Double Cheese Burger</h3>
+            <span class="menu-item-price">₹280</span>
+          </div>
+          <p class="menu-item-desc">Loaded premium burger with crispy onion rings, fries, and melting cheese.</p>
+          <button class="menu-item-btn open-modal-btn">Reserve & Order</button>
+        </div>
+      </div>
+      
+      <!-- Menu Item 4: Dessert -->
+      <div class="menu-item" data-category="desserts">
+        <span class="menu-item-badge">Sweet Finish</span>
+        <img src="assets/images/dish_dessert.png" alt="Chocolate Lava Cake" class="menu-item-img">
+        <div class="menu-item-content">
+          <div class="menu-item-header">
+            <h3 class="menu-item-title">Molten Lava Cake</h3>
+            <span class="menu-item-price">₹200</span>
+          </div>
+          <p class="menu-item-desc">Decadent chocolate cake with hot center oozing out, vanilla bean ice cream.</p>
+          <button class="menu-item-btn open-modal-btn">Reserve & Order</button>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Why Choose Us -->
+  <section class="features reveal" id="features">
+    <div class="text-center">
+      <h4 class="text-gold" style="font-family: var(--font-body); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px;">Why Quality Restaurant</h4>
+      <h2 class="section-title">The Premium Choice</h2>
+      <p class="section-subtitle">We blend culinary excellence with a warm atmosphere to give you a 5-star experience every single time.</p>
+    </div>
+    
+    <div class="features-grid">
+      <div class="feature-card">
+        <i class="fa-solid fa-utensils feature-icon"></i>
+        <h3>Delicious Taste</h3>
+        <p>Expert chefs preparing high-quality, flavorful meals that keep you coming back.</p>
+      </div>
+      <div class="feature-card">
+        <i class="fa-solid fa-couch feature-icon"></i>
+        <h3>Family Ambience</h3>
+        <p>A comfortable, warm, and luxurious seating environment perfect for gatherings.</p>
+      </div>
+      <div class="feature-card">
+        <i class="fa-solid fa-graduation-cap feature-icon"></i>
+        <h3>Student-Friendly</h3>
+        <p>Conveniently located near SRM University with meals designed for student cravings.</p>
+      </div>
+      <div class="feature-card">
+        <i class="fa-solid fa-bolt feature-icon"></i>
+        <h3>Fast Service</h3>
+        <p>Express dine-in, fast takeaway, and no-contact delivery right to your door.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Customer Reviews -->
+  <section class="reviews reveal" id="reviews">
+    <div class="text-center">
+      <h4 class="text-gold" style="font-family: var(--font-body); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 10px;">Testimonials</h4>
+      <h2 class="section-title">What Our Guests Say</h2>
+      <p class="section-subtitle">Rated 4.8/5 by hundreds of happy customers across Kattankulathur.</p>
+    </div>
+    
+    <div class="reviews-slider glass-panel" id="reviewSlider">
+      <div class="review-card">
+        <div class="review-stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p class="review-text">"Very nice good food yummy taste. A perfect spot near SRM for hanging out with friends after class!"</p>
+        <div class="review-author">
+          <div class="author-avatar">R</div>
+          <div class="author-info">
+            <h4>Rahul S.</h4>
+            <p>SRM Student</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="review-card">
+        <div class="review-stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+        </div>
+        <p class="review-text">"Wow good food. The ambience is incredibly premium for the price. We come here for family dinners."</p>
+        <div class="review-author">
+          <div class="author-avatar">A</div>
+          <div class="author-info">
+            <h4>Anjali M.</h4>
+            <p>Kattankulathur Resident</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="review-card">
+        <div class="review-stars">
+          <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+        </div>
+        <p class="review-text">"Nice ambience and food experience. Highly recommend their Tandoori platter and the lava cake is to die for!"</p>
+        <div class="review-author">
+          <div class="author-avatar">V</div>
+          <div class="author-info">
+            <h4>Vikram K.</h4>
+            <p>Local Food Lover</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Banner -->
+  <section class="cta-banner reveal">
+    <h2>Reserve Your Table or Order Your Favorites Today</h2>
+    <div class="hero-ctas">
+      <button class="btn btn-primary open-modal-btn">Book Table</button>
+      <button class="btn btn-outline" onclick="window.location.href='#contact'">Call Restaurant</button>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact reveal" id="contact">
+    <div class="contact-container">
+      <div class="contact-info-block">
+        <h2 class="section-title" style="font-size: 2.5rem; margin-bottom: 2rem;">Get in Touch</h2>
+        
+        <div class="contact-item">
+          <i class="fa-solid fa-location-dot contact-icon"></i>
+          <div class="contact-details">
+            <h4>Location</h4>
+            <p>Pillayar Koil St, SRM University,<br>Kattankulathur, Tamil Nadu 603203</p>
+          </div>
+        </div>
+        
+        <div class="contact-item">
+          <i class="fa-solid fa-clock contact-icon"></i>
+          <div class="contact-details">
+            <h4>Opening Hours</h4>
+            <p>Monday - Sunday<br>11:00 AM - 11:00 PM</p>
+          </div>
+        </div>
+        
+        <div class="contact-item">
+          <i class="fa-solid fa-phone contact-icon"></i>
+          <div class="contact-details">
+            <h4>Call Us</h4>
+            <p>+91 88078 86643</p>
+          </div>
+        </div>
+        
+        <a href="https://wa.me/918807886643" target="_blank" class="whatsapp-btn">
+          <i class="fa-brands fa-whatsapp" style="font-size: 1.2rem;"></i> WhatsApp Quick Chat
+        </a>
+      </div>
+      
+      <div class="map-container">
+        <!-- Mock Map visual with iframe (In production, replace with actual Google Maps Embed API) -->
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15558.118228308552!2d80.0353139!3d12.8226955!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a52f712b82a78d9%3A0xfdb944a3aee53831!2sSRM%20Institute%20of%20Science%20and%20Technology!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h2>Quality.</h2>
+        <p>A premium family restaurant offering delicious food, welcoming ambience, and memorable dining experiences for everyone.</p>
+        <div class="social-links">
+          <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-icon"><i class="fa-brands fa-twitter"></i></a>
+        </div>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#menu">Our Menu</a></li>
+          <li><a href="#reviews">Testimonials</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Services</h4>
+        <ul class="footer-links">
+          <li><a href="#">Dine-in</a></li>
+          <li><a href="#">Takeaway</a></li>
+          <li><a href="#">No-contact Delivery</a></li>
+          <li><a href="#">Private Events</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li><a href="tel:+918807886643">+91 88078 86643</a></li>
+          <li><a href="mailto:hello@qualityrestaurant.in">hello@qualityrestaurant.in</a></li>
+          <li><a href="#">SRM University Area</a></li>
+        </ul>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2026 Quality Restaurant. All Rights Reserved. Designed for premium experience.</p>
+    </div>
+  </footer>
+
+  <!-- Interactive Reservation Modal -->
+  <div class="modal-overlay" id="reservationModal">
+    <div class="modal-content">
+      <i class="fa-solid fa-xmark close-modal" id="closeModal"></i>
+      <h3 class="text-gold">Reserve Your Table</h3>
+      <p>Fill out the details below to book your premium dining experience.</p>
+      
+      <form id="reservationForm">
+        <div class="form-row">
+          <div class="form-group">
+            <input type="text" class="form-control" placeholder="Full Name" required>
+          </div>
+          <div class="form-group">
+            <input type="tel" class="form-control" placeholder="Phone Number" required>
+          </div>
+        </div>
+        
+        <div class="form-row">
+          <div class="form-group">
+            <input type="date" class="form-control" required>
+          </div>
+          <div class="form-group">
+            <select class="form-control" required>
+              <option value="" disabled selected>Select Time</option>
+              <option value="12:00 PM">12:00 PM</option>
+              <option value="1:00 PM">1:00 PM</option>
+              <option value="7:00 PM">7:00 PM</option>
+              <option value="8:00 PM">8:00 PM</option>
+              <option value="9:00 PM">9:00 PM</option>
+              <option value="10:00 PM">10:00 PM</option>
+            </select>
+          </div>
+        </div>
+        
+        <div class="form-group">
+          <select class="form-control" required>
+            <option value="" disabled selected>Number of Guests</option>
+            <option value="1">1 Person</option>
+            <option value="2">2 People (Couple)</option>
+            <option value="4">4 People (Family)</option>
+            <option value="6">6 People (Group)</option>
+            <option value="8+">8+ People</option>
+          </select>
+        </div>
+        
+        <div class="form-group">
+          <textarea class="form-control" placeholder="Special Requests (Optional)"></textarea>
+        </div>
+        
+        <button type="submit" class="btn btn-primary" style="width: 100%;">Confirm Reservation</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- JavaScript logic -->
+  <script src="app.js"></script>
+</body>
+</html>
